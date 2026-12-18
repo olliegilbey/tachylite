@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
+          # Take the newest 24.x, not the runner's cached one.
+          check-latest: true
           cache: npm
           cache-dependency-path: browser/package-lock.json
       - run: make check PLAYWRIGHT_INSTALL=--with-deps
