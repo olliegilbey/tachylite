@@ -21,8 +21,8 @@ jobs:
           tool: cargo-machete,cargo-deny
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
-          # Take the newest 24.x, not the runner's cached one.
+          node-version: 26
+          # Take the newest 26.x, not the runner's cached one.
           check-latest: true
           cache: npm
           cache-dependency-path: browser/package-lock.json
